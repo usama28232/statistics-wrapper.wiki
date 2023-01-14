@@ -45,6 +45,14 @@ So, the current business logic goes as:
 
 ![](https://github.com/usama28232/statistics-wrapper/blob/development/statistics-businesslogic-flow.png)
 
+## JMonitor & Spring Actuator
+I have used JMonitor to display number of hits, min/max/average time of the requests, since I have placed my cache at the service layer so JMonitor is configured to watch this layer. I have also added Spring Actuator to keep an eye on thread pools and all actuator endpoints are enabled
+
+**Note: **Spring Actuator & JMonitor dependencies are injected through Summary Module
+
+* http://localhost:8081/app/public/summary (JMonitor)
+* http://localhost:8081/app/actuator (Actuator)
+
 
 ## Cache
 
